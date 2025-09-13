@@ -1,0 +1,141 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* Light blue background */
+    color: #333; /* Dark text for readability */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #004080; /* Dark blue for headings */
+    text-align: center;
+}
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff; /* White background for form */
+    border: 1px solid #d1e7ff; /* Light blue border */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+label {
+    font-weight: bold;
+    color: #004080; /* Dark blue for labels */
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="number"],
+input[type="text"]{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #b3d9ff; /* Light blue border */
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input[type="number"],
+input[type="text"]:focus {
+    border-color: #004080; /* Dark blue border on focus */
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 64, 128, 0.5); /* Blue glow */
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #004080; /* Dark blue button */
+    color: #ffffff; /* White text */
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0059b3; /* Lighter blue on hover */
+}
+
+h2 {
+    margin-top: 20px;
+    border-bottom: 2px solid #b3d9ff; /* Light blue underline */
+    padding-bottom: 5px;
+}
+/* Style for the results container */
+#results {
+    max-width: 600px;
+    margin: 30px auto; /* Center align with more spacing */
+    padding: 25px; /* Increased padding for better spacing */
+    background-color: #f9fbff; /* Softer light blue background */
+    border: 2px solid #b3d9ff; /* Slightly thicker light blue border */
+    border-radius: 12px; /* Rounded corners for a modern look */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Enhanced shadow for depth */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font style */
+    color: #333; /* Dark text for readability */
+    display: flex; /* Use flexbox for alignment */
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center-align all child elements */
+}
+
+/* Style for each paragraph inside #results */
+#results p {
+    font-size: 18px; /* Slightly larger font size */
+    margin: 10px 0; /* Reduced spacing between paragraphs */
+    line-height: 1.6; /* Improved line spacing */
+    color: #004080; /* Dark blue for text */
+    display: flex; /* Use flexbox for alignment */
+    justify-content: space-between; /* Align text and values */
+    align-items: center; /* Center-align heading and value vertically */
+}
+
+/* Style for strong text inside #results */
+#results p strong {
+    color: #0059b3; /* Slightly lighter blue for emphasis */
+    font-weight: bold;
+    font-size: 18px; /* Same font size for consistency */
+    font-family: 'Roboto', sans-serif; /* Clean and modern font for strong text */
+}
+
+/* Highlight the profit value in a box */
+#profit {
+    background-color: #e6f7ff; /* Light blue background for the profit box */
+    border: 2px solid #0059b3; /* Dark blue border for emphasis */
+    border-radius: 8px; /* Rounded corners for the box */
+    padding: 10px 15px; /* Padding inside the box */
+    font-size: 20px; /* Slightly larger font size for profit */
+    font-weight: bold; /* Make the profit text bold */
+    color: #004080; /* Dark blue text color */
+    text-align: center; /* Center-align the text */
+    margin: 15px auto; /* Add spacing and center the box */
+    max-width: 300px; /* Limit the width of the box */
+    display: block; /* Ensure the box behaves as a block element */
+}
+
+/* Style for the button inside #results */
+#copyBtn {
+    display: block; /* Make the button a block element */
+    margin: 20px auto; /* Center the button horizontally and add vertical spacing */
+    padding: 10px 20px; /* Add padding for better appearance */
+    background-color: #004080; /* Dark blue background */
+    color: #ffffff; /* White text color */
+    border: none; /* Remove default border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 16px; /* Font size for readability */
+    cursor: pointer; /* Pointer cursor on hover */
+    text-align: center; /* Center-align text inside the button */
+    max-width: 200px; /* Limit the width of the button */
+}
+
+/* Add hover effect for the button */
+#copyBtn:hover {
+    background-color: #0059b3; /* Slightly lighter blue on hover */
+}
